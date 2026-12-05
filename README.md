@@ -1,148 +1,70 @@
-# WikiFint LeadRadar Pro — Zero-API-Cost B2B Google Maps Scraper & Deep Email Discovery Suite
+# WikiFint LeadRadar Pro: Google Maps lead extractor for Windows
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-leadradar.wikifint.com-0284c7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://leadradar.wikifint.com)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20Ubuntu-2563eb?style=for-the-badge&logo=windows&logoColor=white)](#architecture)
-[![License](https://img.shields.io/badge/License-Commercial%20Lifetime-10b981?style=for-the-badge&logo=keycdn&logoColor=white)](#commercial-editions)
-[![API Cost](https://img.shields.io/badge/Google%20API%20Fee-%240.00%20(Zero)-emerald?style=for-the-badge&logo=google-cloud&logoColor=white)](#why-wikifint-leadradar)
+[![Website](https://img.shields.io/badge/Website-leadradar.pro-2563eb?style=flat-square)](https://leadradar.pro)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-2563eb?style=flat-square)](https://leadradar.pro/download)
+[![Price](https://img.shields.io/badge/Price-%2449%20once-10b981?style=flat-square)](https://buy.wikifint.com/l/wikifint-leadradar)
 
-> **Tired of paying $100+/mo for Apify, PhantomBuster, or Google Cloud API credits?**  
-> **WikiFint LeadRadar Pro** is a high-performance, self-hosted B2B Google Maps lead extraction engine that runs 100% client-side with **ZERO API fees**. Extract unlimited verified business records, direct phone numbers, authentic 19-digit Google CIDs, and deep-crawled contact emails worldwide (US, UK, CA, AU, EU, Gulf & Global) in seconds.
+LeadRadar Pro is a Windows desktop app for building local business lead lists from Google Maps. You type a business type and a city, for example "dentist" and "Manchester". The app opens Google Maps on your own PC, collects the businesses it lists and saves them to a CSV file.
 
----
+This repository holds the product page and images. The app itself is commercial and closed source; download it from [leadradar.pro/download](https://leadradar.pro/download).
 
-### 🌐 Try the Interactive Web Demo (No Signup Required)
-Experience the speed and data structure before downloading:  
-👉 **[https://leadradar.wikifint.com/demo](https://leadradar.wikifint.com/demo)** *(Free Live Test Runs Included)*
+![LeadRadar Pro v3 (illustration with example businesses)](assets/leadradar-v3.jpg)
+*Illustration. The businesses and phone numbers shown are examples, not real records.*
 
 ---
 
-## 📸 Product Screenshots & Live Lead Discovery Stream
+## What you get for each business
 
-### 1. Live Streaming Verified Tier-1 Leads (Zero API Charges)
-![Live Tier-1 Lead Stream](assets/01_live_tier1_stream.png)
+| Column | What it contains |
+| :--- | :--- |
+| `Company`, `Category` | Business name and Google Maps category |
+| `Phone`, `Website` | As listed on Google Maps |
+| `Email` | A public email address found on the business's own website, if there is one |
+| `Address`, `City`, `State`, `Postcode`, `Country` | From the Google Maps address. Some service-area businesses (plumbers, for example) hide their street address; then the city and state come from your search and the postcode stays empty |
+| `Rating`, `Reviews` | Star rating and number of reviews |
+| `Cid`, `MapsUrl` | Google's place ID and a link to the business on Google Maps, useful for removing duplicates |
+| `Keyword`, `Location` | The search that found it |
 
-### 2. Standalone Hero Extraction Dashboard
-![WikiFint LeadRadar Hero Dashboard](assets/02_hero_dashboard.png)
+**About emails:** LeadRadar checks each business's website for a public email address. In our December 2026 test of 100 leads in the UK, US, Canada, Australia and India, about 4 in 10 businesses had one. Businesses without a website, or without an email on it, will have an empty `Email` column.
 
-### 3. Lifetime Pro Edition & Features
-![Lifetime Pro Edition Features](assets/03_pricing_modal.png)
+**Accuracy check:** in the same test we opened each lead on Google Maps and compared the name and phone number: 99 of 100 matched (the one difference was a business that shows two different phone numbers on Google).
 
----
+## How it works
 
-## ⚡ Why WikiFint LeadRadar Outperforms Competitors
+1. Download and install the app from [leadradar.pro/download](https://leadradar.pro/download) (Windows 10 or 11).
+2. Open LeadRadar Pro. It opens in your web browser on your own PC.
+3. Pick a country, enter a business type and one or more cities, and press Start.
+4. Leads appear as they are found. Export them to CSV for Excel, Google Sheets or your outreach tool.
 
-| Feature | Standard Apify / Outscraper | Cheap Chrome Extensions | WikiFint LeadRadar Pro |
-| :--- | :---: | :---: | :---: |
-| **API Costs** | $5 – $15 per 1k leads | Free / Hidden limits | 🟢 **$0.00 (Zero API Fees Forever)** |
-| **Monthly Subscription** | $49 – $199 / month | $19 – $49 / month | 🟢 **Lifetime One-Time Purchase** |
-| **Email Discovery** | Extra fee per email | ❌ Missing (Phone only) | 🟢 **Built-in Deep Website Crawler** |
-| **System Stability** | Cloud Queue lag | ❌ Freezes browser after 200 leads | 🟢 **Compiled 64-Bit Virtual DOM** |
-| **24/7 Server Scaling** | High server bill | ❌ Impossible (Requires browser) | 🟢 **Ubuntu VPS / Local Linux Server Daemon** |
-| **Data Privacy** | Stored on 3rd party servers | Browser history exposed | 🟢 **100% Client-Side Private Storage** |
+The first 20 leads are free on each PC, without a card or sign-up. You can also see sample data from our database in your browser at [leadradar.pro/demo](https://leadradar.pro/demo).
 
----
+## Good to know before you buy
 
-## 💎 Key Features
+- **Windows only for now.** There is no Mac or Linux version yet.
+- **Your PC has to stay on** while LeadRadar collects leads. It is not a cloud service.
+- **No Google API key and no monthly fee.** It uses Google Maps in a browser on your PC (Microsoft Edge or Google Chrome).
+- **Speed depends on Google and your connection.** In our tests, 20 leads took between about 10 seconds and 1 minute, including the website email check.
+- **Windows SmartScreen warning:** the installer is not code-signed yet, so Windows may show "Windows protected your PC". Click "More info", then "Run anyway". Step-by-step pictures are on the [download page](https://leadradar.pro/download).
+- **Tested countries:** UK, USA, Canada, Australia and India. Other countries work on Google Maps too, but we have not checked their address formats as closely.
+- **Use the data responsibly.** When you contact businesses, follow the anti-spam and privacy rules that apply to you (for example CAN-SPAM, GDPR or PECR).
 
-- **Zero Google API Bills:** Bypasses expensive Google Cloud Platform fees using native headless DOM streaming.
-- **Deep Website Email Discovery:** Automatically crawls company websites for direct decision-maker emails (`admin@`, `info@`, `contact@`, etc.).
-- **Worldwide & Tier-1 Global Reach:** Extract leads from any country worldwide — Tier-1 markets (United States, United Kingdom, Canada, Australia, Germany, France) plus UAE, Saudi Arabia, Singapore, India, and all global territories.
-- **Nationwide Bulk Mining:** 1-Click extraction across 25–30 major metropolitan hubs simultaneously.
-- **Authentic 19-Digit Google Maps Customer IDs (CID):** Verifiable numerical CID format (`1250409851944524724`) for deduplication and CRM enrichment.
-- **Smooth Virtual Table Buffer:** Renders streaming rows with zero memory lag or browser crashes.
-- **Instant Spreadsheet Export:** Download clean `.csv` and `.xlsx` ready for cold email outreach (Instantly, Smartlead, Lemlist).
+## Price and license
 
----
+- **$49 once** for a lifetime license. One license works on **2 Windows PCs**.
+- No subscription, no credits.
+- **Refund:** full refund within 7 days of purchase if you have extracted fewer than 1,000 leads. Details: [leadradar.pro/refund](https://leadradar.pro/refund).
+- Buy: [buy.wikifint.com/l/wikifint-leadradar](https://buy.wikifint.com/l/wikifint-leadradar). After purchase, paste the license key from your receipt into the app under "Enter License" (app version 3.0.2 or later), or open [leadradar.pro/redeem](https://leadradar.pro/redeem) to swap it for a `RADAR-PRO-...` key.
+- AppSumo codes are also redeemed at [leadradar.pro/redeem](https://leadradar.pro/redeem).
 
-## 🏗️ Architecture & Deployment Options
+## Privacy
 
-```mermaid
-graph TD
-    subgraph Client Environments
-        A["Windows Desktop GUI (.exe)"]
-        B["Headless Linux VPS / Local Ubuntu Server"]
-    end
+Your searches and leads stay on your PC. The app contacts our server only to activate your license and to check it once a day; that check sends the license key, a machine ID, the app version and the number of leads extracted on that PC (used for the refund rule). Full policy: [leadradar.pro/privacy](https://leadradar.pro/privacy).
 
-    subgraph Extraction Core Engine
-        C["High-Speed Stream Engine"]
-        D["Deep Website Email Discovery Crawler"]
-    end
+## Support
 
-    subgraph Data Outputs
-        E["Live Virtual Table Stream"]
-        F["Clean Excel / CSV Export (with CID & Country)"]
-    end
-
-    A --> C
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-```
-
-### 1. Windows Desktop Portable Edition
-- Single portable executable (No Python or complex setup required).
-- Built-in automatic browser dashboard launcher at `http://localhost:8501`.
-- Ideal for solo marketers, freelancers, and sales reps.
-
-### 2. 24/7 Headless Linux VPS or Local Ubuntu Server Daemon
-- Deploy onto an inexpensive ($4–$6/mo) Ubuntu Cloud VPS (Hetzner, DigitalOcean, Contabo) **OR run on your own local Linux home/office server**.
-- Runs 24/7 continuously in the background mining millions of records without keeping your personal laptop awake.
+- Email: [support@wikifint.com](mailto:support@wikifint.com)
+- Website: [leadradar.pro](https://leadradar.pro)
 
 ---
 
-## 🚀 How It Works (Download & Activation)
-
-Anyone can download the software client directly from our central release server:
-👉 **[Download Latest Client Package](https://leadradar.wikifint.com/download/latest)**
-
-> [!NOTE]
-> **License Requirement:** The software is free to download. To unlock extraction and generate unlimited leads, simply enter your official lifetime License Key (`RADAR-PRO-XXXX-XXXX...`) upon first launch.
-
-### Step-by-Step Setup:
-1. Download the latest client `.zip` archive from the link above.
-2. Extract the archive to any folder on your Windows PC or Linux server.
-3. Launch `WikiFint_LeadRadar_Pro.exe` (or run daemon on Ubuntu).
-4. Enter your purchased **License Key** to activate unlimited worldwide lead mining.
-
----
-
-## 📦 Data Schema in Exported Spreadsheets
-
-Every extracted record includes:
-- **`Company`**: Official business title (e.g. *Oasis Dental Studio of Sydney*)
-- **`Category`**: Target industry / niche (e.g. *Dental Clinic*, *Real Estate Agency*)
-- **`Email`**: Deep-crawled contact email
-- **`Phone`**: Formatted telephone number with national/area dialing codes
-- **`Website`**: Clean verified business website URL
-- **`Address`**: Physical street address and postal sector
-- **`City`**: Target metropolitan hub
-- **`Country`**: Country name / region (Tier-1 & Worldwide)
-- **`Review`**: Google Maps star rating score (e.g. *4.8*)
-- **`Rating`**: Total number of customer reviews
-- **`Cid`**: Authentic 19-digit Google Maps Customer ID
-
----
-
-## 🛒 Commercial Pricing & Purchasing
-
-| Edition | Price | Target Audience | Workstations |
-| :--- | :---: | :--- | :---: |
-| **Solo Marketer** | **$49** | Solo Marketers & Freelancers | 1 Workstation |
-| **Agency Growth** | **$99** | Agencies & Lead Gen Teams | Up to 3 Workstations |
-| **Enterprise Cloud** | **$199** | Massive 24/7 Mining Teams | Windows GUI + Ubuntu VPS / Local Server |
-
-👉 **Purchase Instant Lifetime License:** [https://buy.wikifint.com/l/wikifint-leadradar](https://buy.wikifint.com/l/wikifint-leadradar) *(Instant Key & Software Delivery)*
-
----
-
-## 📞 Support & Community
-
-- **Official Website & Landing Page:** [leadradar.wikifint.com](https://leadradar.wikifint.com)
-- **Live Interactive Demo:** [leadradar.wikifint.com/demo](https://leadradar.wikifint.com/demo)
-- **Official Store Checkout:** [buy.wikifint.com](https://buy.wikifint.com/l/wikifint-leadradar)
-- **Email Support:** [support@wikifint.com](mailto:support@wikifint.com)
-- **Built & Maintained by:** WikiFint Developer Team
-
----
-*© 2026 WikiFint LeadRadar. All Rights Reserved. Zero API Fees. Self-Hosted B2B Intelligence.*
+LeadRadar Pro is made by WikiFint Technologies Ltd., Kolkata, India. Google Maps is a trademark of Google LLC; LeadRadar is not affiliated with or endorsed by Google.
